@@ -173,6 +173,11 @@ const nextConfig = {
         destination: '/hq-leathercon/:path*',
         permanent: true,
       },
+      {
+        source: '/demos/woshico',
+        destination: '/demos/woshico/index.html',
+        permanent: false,
+      },
       // Consolidated Redirects: Removed 160 Templates -> Exact Matching Interactive Tools & UK Compliance Guides
       {
         source: '/tools/food-allergen-chart',

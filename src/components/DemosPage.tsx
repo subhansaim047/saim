@@ -122,19 +122,19 @@ const demos: DemoItem[] = [
 
   {
     id: "woshico",
-    title: "Woshico Cleaning (Next.js)",
-    description: "A pixel-perfect Webflow to Next.js 14 port. Built with React Server Components, pure CSS Modules (no Tailwind), and strict performance optimizations.",
-    category: "Business Landing",
+    title: "Woshico – Mobile Car Wash & Auto Spa",
+    description: "A full 17-page mobile car wash and auto detailing platform featuring full-bleed hero video, interactive before/after comparison slider, package pricing tabs, and online booking.",
+    category: "Car Detailing & Automotive Repair",
     features: [
-      "Next.js 14 App Router",
-      "CSS Modules & TypeScript",
-      "Zero-Tailwind Architecture",
-      "Hardware-Accelerated Smooth Scroll"
+      "17-Page Multi-Page Ecosystem (Services, Team, Pricing, FAQ)",
+      "Interactive Before/After Car Wash Comparison Slider",
+      "Dynamic Vehicle Type Pricing Tabs (Sedan, SUV, MiniBus)",
+      "100% Local Asset Bundling & Instant Mobile Drawer"
     ],
-    tags: ["Next.js 14", "CSS Modules", "TypeScript", "Port"],
+    tags: ["Mobile Car Wash", "Auto Spa", "Video Hero", "Interactive UI"],
     demoUrl: "/demos/woshico/index.html",
     previewImage: "/demos/previews/woshico-cleaning-services-preview.webp",
-    badge: "Next.js App"
+    badge: "17-Page Live Build"
   }
 ,
   {

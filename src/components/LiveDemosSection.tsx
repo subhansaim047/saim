@@ -82,14 +82,14 @@ const FEATURED_DEMOS: FeaturedDemo[] = [
   },
   {
     id: "woshico",
-    title: "Woshico – Commercial Cleaning",
-    category: "B2B & Service Business",
-    badge: "Next.js App Router",
+    title: "Woshico – Mobile Car Wash & Auto Spa",
+    category: "Automotive & Mobile Services",
+    badge: "17-Page Live Build",
     description:
-      "Pixel-perfect commercial service platform engineered on Next.js with React Server Components, hardware-accelerated smooth scroll, and instant lead capture.",
+      "Multi-page mobile car wash and auto detailing platform with video hero, interactive before/after slider, vehicle tier pricing tabs, and instant booking.",
     demoUrl: "/demos/woshico/index.html",
     previewImage: "/demos/previews/woshico-cleaning-services-preview.webp",
-    highlights: ["Next.js Server Components", "95+ Core Web Vitals", "Instant Quote CTA"],
+    highlights: ["17-Page Full Build", "Before/After Slider", "Vehicle Pricing Tabs"],
   },
 ];
 

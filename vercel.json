@@ -148,6 +148,11 @@
   ],
   "redirects": [
     {
+      "source": "/demos/woshico",
+      "destination": "/demos/woshico/index.html",
+      "permanent": false
+    },
+    {
       "source": "/tools/food-allergen-chart",
       "destination": "/tools/allergen-matrix-generator",
       "permanent": true
